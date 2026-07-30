@@ -1,16 +1,40 @@
-# React + Vite
+# Postulación a Becas Académicas
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Ejercicio independiente —  Proyecto Core Académico de Admisiones.
 
-Currently, two official plugins are available:
+## Descripción
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Formulario en React que permite registrar la postulación de un estudiante a becas académicas. Valida en tiempo real que el promedio acumulado cumpla el mínimo requerido (3.5) antes de permitir el envío.
 
-## React Compiler
+## Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Formulario con nombre del estudiante, promedio acumulado y estrato socioeconómico.
+- Un único objeto de estado (`useState`) maneja los tres campos.
+- Renderizado condicional: si el promedio es menor a 3.5, se muestra un aviso y el botón de envío se bloquea automáticamente.
+- Al enviar una postulación válida, se muestra una alerta con los datos consolidados y el formulario se limpia.
 
-## Expanding the ESLint configuration
+## Tecnologías
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- CSS
+
+## Cómo correr el proyecto
+
+```bash
+npm install
+npm run dev
+```
+
+Luego abre `http://localhost:5173` en el navegador.
+
+## Estructura
+
+```
+src/
+├── components/
+│   └── PostulacionBeca.jsx
+├── App.jsx
+├── App.css
+└── main.jsx
+```
