@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Postulación a Becas Académicas
 
 Ejercicio independiente —  Proyecto Core Académico de Admisiones.
@@ -38,3 +39,6 @@ src/
 ├── App.css
 └── main.jsx
 ```
+=======
+# reto-postulacion-becas
+>>>>>>> 5f080406c5ecd3a5c0a45aee3502f248d0736321
